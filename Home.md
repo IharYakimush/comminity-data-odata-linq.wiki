@@ -1,22 +1,22 @@
-Welcome to the Comminity.OData.Linq wiki!
+# Welcome to the Comminity.OData.Linq wiki!
 
-This project allow to use OData text query with IQuerable interface without ASP.NET dependency.
+Use OData text query parameters in LINQ with IQuerable interface without ASP.NET dependency.
 
-List of currently supported parameters:
+### Currently supported parameters:
 - $filter
 - $orderby
 - $select
 - $expand
 
-Supported platforms:
+### Supported platforms:
 - netstandard2.0
 - net45
 
-Nuget packages
+### Nuget packages
 - https://www.nuget.org/packages/Community.OData.Linq
 - https://www.nuget.org/packages/Community.OData.Linq.Json
 
-Getting started code sample:
+### Getting started code sample:
 
 ```
 
