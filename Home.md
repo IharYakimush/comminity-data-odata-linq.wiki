@@ -16,8 +16,10 @@ Use OData text query in linq expresson for any IQuerable without ASP.NET depende
 - https://www.nuget.org/packages/Community.OData.Linq
 - https://www.nuget.org/packages/Community.OData.Linq.Json
 
-### Getting started code sample:
+### .NET Fiddle
+https://dotnetfiddle.net/7Ndwot
 
+### Getting started code sample:
 ```
 
     using System;
