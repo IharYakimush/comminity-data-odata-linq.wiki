@@ -1,6 +1,6 @@
 # Welcome to the Comminity.OData.Linq wiki!
 
-Use OData text query parameters in LINQ with IQuerable interface without ASP.NET dependency.
+Use OData text query in linq expresson for any IQuerable without ASP.NET dependency
 
 ### Currently supported parameters:
 - $filter
