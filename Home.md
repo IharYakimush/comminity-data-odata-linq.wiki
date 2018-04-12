@@ -1,61 +1,9 @@
 # Welcome to the Comminity.OData.Linq wiki!
 
-Use OData text query in linq expresson for any IQuerable without ASP.NET dependency
+This project was founded to allow usage of OData filter text expressions in LINQ. It is forked from official OData for WebApi implementation available at https://github.com/OData/WebApi.
 
-### Currently supported parameters:
-- $filter
-- $orderby
-- $select
-- $expand
+### When it is make sense to use this project
+- Use it if you need OData queries in non web applications (e.g. console or desktop applications)
+- In Web API if you need only to apply OData query parameters to your entities, instead of building full OData specification web service
 
-### Supported platforms:
-- netstandard2.0
-- net45
-
-### Nuget packages
-- https://www.nuget.org/packages/Community.OData.Linq
-- https://www.nuget.org/packages/Community.OData.Linq.Json
-
-### .NET Fiddle
-https://dotnetfiddle.net/7Ndwot
-
-### Getting started code sample:
-```
-
-    using System;
-    using System.Linq;
-
-    using Community.OData.Linq;
-
-    public class Entity
-    {
-        public int Id { get; set; }
-
-        public string Name { get; set; }
-    }
-
-    public static class GetStartedDemo
-    {
-        public static void Demo()
-        {
-            Entity[] items =
-                {
-                    new Entity { Id = 1, Name = "n1" },
-                    new Entity { Id = 2, Name = "n2" },
-                    new Entity { Id = 3, Name = "n3" }
-                };
-            IQueryable<Entity> query = items.AsQueryable();
-
-            var result = query.OData().Filter("Id eq 1 or Name eq 'n3'").OrderBy("Name desc").ToArray();
-
-            // Id: 3 Name: n3
-            // Id: 1 Name: n1
-            foreach (Entity entity in result)
-            {
-                Console.WriteLine("Id: {0} Name: {1}", entity.Id, entity.Name);
-            }
-        }
-    }
-
-```
-
+In order to learn how to use Comminity.OData.Linq go through the wiki pages or visit readme file for latest release at https://github.com/IharYakimush/comminity-data-odata-linq/tree/master
